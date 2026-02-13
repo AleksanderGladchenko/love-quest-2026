@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Love Quest ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div class="background-animation">
+    <span>❤️</span><span>💖</span><span>💕</span><span>💟</span><span>🌹</span><span>✨</span>
+    <span>❤️</span><span>💖</span><span>💕</span><span>💟</span><span>🌹</span><span>✨</span>
+</div>
+
+<div class="glass-container">
+    <div id="game-area" class="fade-in">
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <h2 class="level-title">Рівень <span id="level-indicator">1</span> з 9</h2>
+
+        <div class="photo-frame">
+            <div class="loader"></div>
+            <img id="hint-image" src="" alt="Де шукати?" onload="this.style.opacity=1">
+        </div>
+
+        <p class="instruction">Знайди подарунок та введи секретний код:</p>
+
+        <input type="text" id="code-input" placeholder="КОД" autocomplete="off">
+        <button id="submit-btn">Перевірити</button>
+        <p id="error-msg" class="error-hidden">Невірний код, котику! 🥺</p>
+    </div>
+
+    <div id="final-area" class="hidden">
+        <div class="heart-wrapper">
+            <div class="super-heart" id="heart">❤️</div>
+            <div class="pulse-ring"></div>
+        </div>
+        <p class="tap-hint">Натисни на серце...</p>
+        <div id="reward-content" class="hidden">
+            <h1 class="reward-title">Вітаю, кохана!</h1>
+            <p class="reward-desc">Тобі подаровано сертифікат на <strong>1500 грн</strong> на будь-які книжки! 📚✨</p>
+        </div>
+    </div>
+</div>
+
+<div id="easter-egg-btn" class="hidden">
+    <button class="scary-trigger">💀 Якщо не страшно, натисни...</button>
+</div>
+
+<div id="modal-khinkali" class="modal">
+    <div class="modal-content glass-card">
+        <span class="close-btn">&times;</span>
+        <h2>🥟 Секретна місія</h2>
+        <p>Приготуй, будь ласка, мені хінкалі — вони чекають у морозилці 🥺❤️</p>
+        <button class="ok-btn">Домовились!</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
